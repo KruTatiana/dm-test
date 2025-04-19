@@ -1,0 +1,6 @@
+@dm365news.Server_HostAddress = http://localhost:5281
+
+GET {{dm365news.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

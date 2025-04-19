@@ -1,0 +1,29 @@
+@import './base.css';
+
+#app {
+  width: 100vw;
+  margin: 0 auto;
+  padding: 0;
+  font-weight: normal;
+  vertical-align: baseline;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 0 15px;
+  width: 100%;
+}
+
+@media (hover: hover) {
+  a:hover {
+    color: #e42e26;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    display: flex;
+    color: #000;
+  }
+}
