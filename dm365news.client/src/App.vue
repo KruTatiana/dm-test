@@ -2,23 +2,7 @@
 import { ref, computed } from 'vue'
 import HeaderComponent from './components/HeaderComponent.vue'
 import Home from './components/HomeComponent.vue'
-// import NewsPage from './components/NewsPage.vue'
 import FooterComponent from './components/FooterComponent.vue'
-
-// const routes = {
-//   '/': Home,
-//   '/article': NewsPage
-// }
-
-// const currentPath = ref(window.location.hash)
-
-// window.addEventListener('hashchange', () => {
-//   currentPath.value = window.location.hash
-// })
-
-// const currentView = computed(() => {
-//   return routes[currentPath.value.slice(1) || '/'] || NotFound
-// })
 
 </script>
 
@@ -28,7 +12,6 @@ import FooterComponent from './components/FooterComponent.vue'
   </header>
   <main className="main">
     <Home />
-    <!-- <component :is="currentView" /> -->
   </main>
   <footer className="footer">
     <FooterComponent />

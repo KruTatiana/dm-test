@@ -9,8 +9,8 @@ import { ref } from 'vue';
   <div :class="[containerClass, footerGridClass]">
     <img src="../assets/PNG/logo_w.png" alt="DM365" className="footer_logo">
     <div className="footer_center">
-      <p><a type="tel" className="footer_tel">+1 855-365-1947</a></p>
-      <p><a type="e-mail" href="" className="footer_email">contact@datamanagement365.com</a></p>
+      <p><a href="tel:+1 855-365-1947" className="footer_tel">+1 855-365-1947</a></p>
+      <p><a href="mailto:contact@datamanagement365.com" className="footer_email">contact@datamanagement365.com</a></p>
     </div>
     <div>
       <p>USA</p>
@@ -35,7 +35,9 @@ import { ref } from 'vue';
   }
 
   .footer_tel {
+    color: white;
     font-size: 2rem;
+    text-decoration: none;
   }
 
   .footer_email {

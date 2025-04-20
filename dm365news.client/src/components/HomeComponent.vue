@@ -13,16 +13,6 @@
 
   const listArray = computed(() => Object.values(newsData.value || {}));
 
-  //const queryNews = computed(() => {
-  //  let listItem = List;
-  //  let search = query.value;
-
-  //  if(search){
-  //    listItem = listItem.filter((i) => i.Title.indexOf(search) !== -1 || i.Text.indexOf(search) !== -1 || i.Type !==null && i.Type.indexOf(search) !== -1)
-  //  }
-  //  return listItem;
-  //})
-
   const queryNews = computed(() => {
     const search = query.value.toLowerCase();
     return listArray.value.filter(
@@ -53,25 +43,9 @@
   }
   });
 
-  //const List = computed(() => newsData.value || []);
-
-  //const listArray = computed(() => Object.values(newsData.value || {}));
-
-  //const List = computed(() => {
-  //  try {
-  //    return newsData.value ? JSON.parse(JSON.stringify(newsData.value)) : [];
-  //  } catch (e) {
-  //    console.error("Error parsing List:", e);
-  //    return [];
-  //  }
-  //});
   watch(newsData, (newValue) => {
     console.log('newsData updated:', newValue);
   });
-
-  //watch(List, (newValue) => {
-  //  console.log('List updated:', newValue);
-  //});
 
   watch(listArray, (newValue) => {
     console.log('listArray updated:', listArray);
@@ -84,7 +58,13 @@
     <div className="search">
       <input type="search" placeholder="Search" v-model="query">
     </div>
-    <NewsList v-if="queryNews && queryNews.length > 0" v-for="(item, index) in queryNews" :date="item.Date" :type="item.Type" :title="item.Title" :text="item.Text" :img="item.img" :key="index" />
+    <NewsList v-if="queryNews && queryNews.length > 0" v-for="(item) in queryNews"
+              :date="item.Date"
+              :type="item.Type"
+              :title="item.Title"
+              :text="item.Text"
+              :image="item.imageUrl"
+              :key="item.id" />
     <p v-if="isLoading">Loading...</p>
     <p v-if="error">{{ error }}</p>
     <p v-if="queryNews && queryNews.length === 0 && !isLoading">No news found.</p>

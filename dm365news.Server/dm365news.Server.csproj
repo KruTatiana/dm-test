@@ -22,4 +22,11 @@
     </ProjectReference>
   </ItemGroup>
 
+  <ItemGroup>
+    <None Include="wwwroot\images\mocks\news1.jpg" />
+    <None Include="wwwroot\images\mocks\news2.jpg" />
+    <None Include="wwwroot\images\mocks\news3.jpg" />
+    <None Include="wwwroot\images\mocks\news4.jpg" />
+  </ItemGroup>
+
 </Project>
