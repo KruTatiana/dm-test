@@ -1,35 +1,84 @@
-# dm365news.client
+# dm365new
 
-This template should help get you started developing with Vue 3 in Vite.
+Сервис показа списка новостей компании с возможностью поиска
+Используется стек: Vue 3 + Vite для фронтенда и .NET 8 для серверной части (моки).
 
-## Recommended IDE Setup
+## 🚀 Как запустить проект
+</br>
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 🧩 Требования
+- **Node.js**: Рекомендуется последняя LTS-версия.
+- **npm** 
+- **.NET 8 SDK**
 
-## Customize configuration
+## ⚙️ Установка и запуск
 
-See [Vite Configuration Reference](https://vite.dev/config/).
 
-## Project Setup
-
-```sh
+### 1. Установка зависимостей для клиентской части
+Перейдите в папку с клиентской частью  `cd dm365news.client` и выполните:
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
 
-```sh
+### 2. Запуск серверной части
+```bash
+cd ../dm365news.Server
+dotnet run 
+```
+### 3. Запуск клиентской части (frontend)
+Если VITE не запустился в отдельном терминале, выполните:
+```bash
+cd ../dm365news.client
 npm run dev
 ```
 
-### Compile and Minify for Production
+### 3. Открытие проекта в браузере
+Клиентская часть будет доступна по адресу, указанному в консоли, обычно это 
 
-```sh
-npm run build
+```bash
+http://localhost:60432
+```
+А API-сервер — на:
+```bash
+https://localhost:7123
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+## Структура проекта 
 
-```sh
-npm run lint
+```bash
+dm365news/
+├── dm365news.client/   # Клиентская часть на Vue 3 + Vite
+└── dm365news.Server/   # Серверная часть на .NET с мок-данными
 ```
+
+## 📦 Используемые технологии
+
+- **Vue 3 (Composition API)**![Vue](https://img.shields.io/badge/Vue.js-3.x-brightgreen?logo=vue.js&logoColor=white)
+
+- **Vite** ![Vite](https://img.shields.io/badge/Vite-^4.x-blueviolet?logo=vite&logoColor=white)
+
+- **.NET 8** ![.NET](https://img.shields.io/badge/.NET-8.0-purple?logo=dotnet&logoColor=white)
+
+- **CORS + Static Files**
+
+- **ESLint + Prettier**
+</br>
+  
+  ![ESLint](https://img.shields.io/badge/ESLint-enabled-blue?logo=eslint&logoColor=white)
+
+
+  ![Prettier](https://img.shields.io/badge/Prettier-code_style-ff69b4?logo=prettier&logoColor=white)
+
+### 📄 Примечания
+
+Изображения находятся в dm365news.Server/wwwroot/images/mocks и доступны через URL:
+https://localhost:7123/images/mocks/example.jpg
+
+Все мок-данные подключаются через /api/Mock.
+
+### Возможности 
+
+- **Поиск по новостям**
+- **Фильтрация по типу**
+- **Динамическая отрисовка из JSON**
