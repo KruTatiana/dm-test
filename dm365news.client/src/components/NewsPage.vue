@@ -1,4 +1,4 @@
-<script setup>
+<!--<script setup>
   import { ref } from 'vue';
 
   const containerClass = ref('container');
@@ -23,4 +23,4 @@
     display: block;
   }
 
-</style>
+</style>-->
