@@ -1,5 +1,5 @@
 <script setup>
-  import { ref, computed, watch } from 'vue';
+  import { computed } from 'vue';
 
   const { text, image, title, type, date } = defineProps(['date', 'type', 'title', 'text', 'image'])
 
@@ -86,6 +86,14 @@
     overflow: hidden;
     font-size: 1.2rem;
     font-weight: lighter;
+  }
+
+  @media (max-width: 992px){
+    .body_container {
+      display: flex;
+      flex-direction: column;
+      height: inherit;
+    }
   }
 
 </style>

@@ -46,4 +46,15 @@ import { ref } from 'vue';
     text-decoration: none;
   }
 
+  @media (max-width: 992px) {
+    .footer_grid {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .footer_logo {
+      max-width:30%;
+    }
+  }
+
 </style>

@@ -29,11 +29,24 @@ import { ref, computed } from 'vue';
     padding: 0.77rem 15px;
   }
 
-  .logo{
+  .logo {
     display: block;
     margin: 5px 0;
-    max-width: 100%;
+    max-width: 125px;
+    width: 100%;
     object-fit: cover;
   }
+
+  @media (max-width: 992px) {
+    h1 {
+      margin-left: 1rem;
+      margin-right: auto;
+    }
+  }
+
+  .logo {
+    width: 30%;
+  }
+
 
 </style>

@@ -1,5 +1,4 @@
 <script setup>
-import { ref, computed } from 'vue'
 import HeaderComponent from './components/HeaderComponent.vue'
 import Home from './components/HomeComponent.vue'
 import FooterComponent from './components/FooterComponent.vue'

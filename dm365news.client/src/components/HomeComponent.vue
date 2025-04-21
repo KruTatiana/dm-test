@@ -1,5 +1,5 @@
 <script setup>
-  import { ref, computed, onMounted, watch, toRaw } from 'vue';
+  import { ref, computed, onMounted, watch } from 'vue';
   import NewsList from './NewsList.vue';
 
   const containerClass = ref('container');
